@@ -144,4 +144,118 @@ If your map is scrollable, **scroll indicators** will appear when needed:
   - **Color**
   - *(Future support planned for pulse animation and custom images)*
 
+## Map Definitions & Loading
 
+---
+
+The final plugin setting group — **`MAPS`** — allows you to define **per-map configurations** using a structured format. Each map entry lets you customize how that map is rendered and behaves in the interactive map system.
+
+---
+
+### Structured Parameters
+
+#### `Editor Map Name`  
+This must **exactly match** the name of the map in the RPG Maker MV editor.  
+> ⚠️ This is **not** the map ID – use the **exact name**.
+
+#### `Custom Map Name`  
+Optional name that appears at the **top-center of the map screen**. This is shown as plain text unless the image version is used.
+
+#### `Custom Map Name as Image`  
+Display the map name as a **custom image** instead of text.  
+- Place your label image inside the folder: `img/maplabels/`
+- Leave this blank to skip map name display entirely.
+
+#### `Map Name Auto Scale`  
+If the image is too large, this setting can **auto-scale** it down.  
+Still, it's best to create the label image at a small size (e.g. 150×100px) to begin with.
+
+---
+
+### Fullscreen Map Image
+
+#### `Fullscreen Map Image`  
+This is the **main map image** for the selected map.
+
+- Place all map images inside `img/maps/`
+- If the folder doesn't exist, create it manually.
+
+#### `Scale Mode (override)`  
+This functions the same as the global **Image Scale Mode**, but allows you to override it per-map.  
+- Leave empty to inherit the global setting.
+
+#### `Pixels Per Tile (override)`  
+Same logic as the global setting.  
+- Leave empty to use the global value.
+- Use a specific value only if this map requires a different tile-to-pixel ratio.
+
+---
+
+### Map Alignment Settings
+
+#### `Image Offset X / Y`  
+Lets you **shift** the start point of the image rendering.
+
+- Offset X: Left margin before the first tile  
+- Offset Y: Top margin before the first tile  
+- `0` means image starts from the top-left pixel
+
+> 💡 Keep these at `0` unless you’re working with non-standard map image sizes.
+
+#### `Image Map Width / Height`  
+Defines the size of the **usable area** of the map image.  
+- `0` means the image extends until the edge (minus the offset).  
+- Useful when your map image is **cropped or resized**.
+
+> Recommended to keep both at `0` unless you're working with a modified map image.
+
+---
+
+### Enable Player Tracking
+
+This setting overrides the global tracking toggle on a **per-map basis**.
+
+- Useful when you want the player marker **disabled on specific maps**.
+
+---
+
+## Conditional Map Visibility
+
+You can restrict access to each map based on in-game conditions.
+
+### Available Conditions:
+
+- The player owns a **specific item**
+- A party member has learned a **specific skill**
+- A **specific actor** is in the party
+- A **specific switch** is ON
+
+### Logic:
+- These conditions use **OR** logic  
+  → If **any one** is true, the map is accessible.
+
+### Custom Fallback Messages:
+
+Each condition has an optional fallback message:
+
+- `If not have item`
+- `If not learned the right skill`
+- `If switch is off`
+- `If actor is not in party`
+
+Use **RPG Maker MV control characters** in the text:
+
+```rpgm
+\C[10]You need the special item to read this map\C[0]
+\I[64] \C[2]Only available after unlocking the shrine\C[0]
+
+### Optional Addons
+
+**Maps can have additional elements and NPCs/events placed on them using other plugins:**
+
+    `InteractiveMapElements:` Place custom elements (buildings, icons, etc.)
+
+   `InteractiveMapNpc:` Display live event markers (NPCs) on the current map
+    (Note: NPCs are only available for the current map at runtime due to technical limitations)
+
+Interactivity such as teleporting, opening related maps, or triggering common events can also be configured through these addons.
