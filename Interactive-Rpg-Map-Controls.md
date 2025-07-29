@@ -1,0 +1,1 @@
+The plugin responsible for controlling the map. Here you can set up keyboard shortcuts.
