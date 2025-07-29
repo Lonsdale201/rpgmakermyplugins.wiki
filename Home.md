@@ -59,7 +59,7 @@ In this guide, you'll learn how to:
 
 | Plugin Name             | Description |
 |-------------------------|-------------|
-| `InteractiveMapElements` | Add static POIs (e.g. towns, doors) with hover/click interaction |
+| `InteractiveMapElements` | Add static POIs (e.g. towns, doors) with click interaction |
 | `InteractiveMapNpc`      | Shows live NPCs/events from the current map |
 | `InteractiveMapManager`  | Enables map-to-map navigation, teleport logic, fast-travel buttons |
 
