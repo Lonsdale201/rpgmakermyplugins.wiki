@@ -67,6 +67,20 @@ Turn this on or off depending on whether you want the player to appear on the ma
 
 ---
 
+## 🔑 Don't Forget: Controls Plugin Required!
+
+> 📌 **Important**:  
+To actually open the map in-game, you **must also install and enable** the `InteractiveRpgMapControls` plugin!
+
+This plugin handles the **hotkey** or **menu integration** for map opening.  
+Without it, the map cannot be opened by the player — unless you call it manually via Plugin Command.
+
+### 🛠️ How to Use
+
+- After installing the plugin, go to its parameters.
+- Set the key or method the player will use to open the map.
+  - Example: open the map using the `M` key.
+
 ✅ That’s it! You now have a working map overlay for your selected map.
 
 
