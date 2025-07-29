@@ -4,14 +4,14 @@ If you want to **see results immediately**, follow this quick setup process. Thi
 
 ---
 
-## 📦 Step 1: Use Default Plugin Settings
+## Step 1: Use Default Plugin Settings
 
 Do **not** change any plugin parameters yet.  
 Leave everything as it is for now — the default setup will work.
 
 ---
 
-## 🖼️ Step 2: Export Your Map as Image
+## Step 2: Export Your Map as Image
 
 Inside RPG Maker MV:
 
@@ -21,7 +21,7 @@ Inside RPG Maker MV:
 
 ---
 
-## 📁 Step 3: Place Image in the Correct Folder
+## Step 3: Place Image in the Correct Folder
 
 1. Go to your project’s `img/` folder  
 2. Create a new folder named `maps`  
@@ -30,7 +30,7 @@ Inside RPG Maker MV:
 
 ---
 
-## ⚙️ Step 4: Link Your Map in Plugin Settings
+## Step 4: Link Your Map in Plugin Settings
 
 In the **Plugin Manager**:
 
@@ -42,7 +42,7 @@ Here you can define **one or more maps** and override global settings per map if
 
 ---
 
-## 🧭 Step 5: Define Map Parameters
+## Step 5: Define Map Parameters
 
 To make the map show up properly, only the **following fields are required**:
 
@@ -50,32 +50,32 @@ To make the map show up properly, only the **following fields are required**:
 This must match the **exact name** of your map in the editor (not the ID!).  
 Make sure to include **spaces, special characters**, and **capitalization** exactly as they appear.
 
-> 🔒 Example: `"Underground - Lab Level B2"`
+> Example: `"Underground - Lab Level B2"`
 
-### 📝 `Custom Map Name` *(optional)*
+###  `Custom Map Name` *(optional)*
 This is a **display name** shown on top of the map. You can leave it empty.
 
-### 🎯 `Enable Player Tracking`
+### `Enable Player Tracking`
 Turn this on or off depending on whether you want the player to appear on the map.
 
 ---
 
-## 📌 Notes for Quick Testing
+## Notes for Quick Testing
 
 - Any value set to `0` usually means “use global/default” — leave them as-is for now.
 - You can always come back later to add map switching, POIs, or NPC overlays.
 
 ---
 
-## 🔑 Don't Forget: Controls Plugin Required!
+## Don't Forget: Controls Plugin Required!
 
-> 📌 **Important**:  
+> **Important**:  
 To actually open the map in-game, you **must also install and enable** the `InteractiveRpgMapControls` plugin!
 
 This plugin handles the **hotkey** or **menu integration** for map opening.  
 Without it, the map cannot be opened by the player — unless you call it manually via Plugin Command.
 
-### 🛠️ How to Use
+### How to Use
 
 - After installing the plugin, go to its parameters.
 - Set the key or method the player will use to open the map.
@@ -178,6 +178,46 @@ You can enable a **player marker** that shows the player’s current position on
 > 🔁 If you choose the **Triangle**, it will rotate based on the player’s facing direction!
 
 You can also **override the tracking behavior per map**, in case you don’t want the marker on certain maps.
+
+---
+
+---
+
+### Show Top Level Window
+
+This setting controls the optional **top-level window** that appears **above the map**, spanning the same width as the map window.
+
+- Enable it by setting to `true`.
+- This window can **dynamically display various data elements** while the map is open.
+- You can customize:
+  - **Font size** (`Top level font size`)
+  - **Layout alignment** (`Top level justify`)
+  - Which **elements to show**
+
+Recommended if you want to show **map names**, **selected POIs**, or **breadcrumb navigation**.
+
+---
+
+### Top Level Elements
+
+Click the `Top Level Elements` parameter to edit the list of items to display.  
+This is a **text array**, where each entry defines one dynamic element per line.
+
+#### Supported Commands:
+
+| Command         | Description                                                                                      |
+|----------------|--------------------------------------------------------------------------------------------------|
+| `showmap`       | Displays the name of the current map. Must be defined in the map's plugin config (`Custom map name`). |
+| `showselected`  | Shows the name of the **currently selected** POI or NPC (works if using InteractiveMapElements or InteractiveMapNpc). |
+| `showbreadcumb` | Shows a breadcrumb-style path of map hierarchy (e.g., `World / Caveroom`) if parent-child maps are linked. |
+
+You can include **multiple elements at once** to display them side-by-side in the top window.
+
+Example:
+
+`showmap`
+`showselected`
+`showbreadcumb`
 
 ---
 
