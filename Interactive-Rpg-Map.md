@@ -1,0 +1,1 @@
+Here you will find help related to the Core plugin.
