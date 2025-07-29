@@ -1,0 +1,1 @@
+Here you will find descriptions and help for the Interactive Map Elements add-on.
