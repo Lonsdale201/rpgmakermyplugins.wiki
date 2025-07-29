@@ -1,3 +1,77 @@
+# ⚡ Quick Setup Guide – Get Results Instantly
+
+If you want to **see results immediately**, follow this quick setup process. This guide skips advanced features and focuses on showing a map image on your current map.
+
+---
+
+## 📦 Step 1: Use Default Plugin Settings
+
+Do **not** change any plugin parameters yet.  
+Leave everything as it is for now — the default setup will work.
+
+---
+
+## 🖼️ Step 2: Export Your Map as Image
+
+Inside RPG Maker MV:
+
+1. **Right-click** the map in the map list  
+2. Choose **"Save as Image"**  
+   This will export a `.png` image of your current map.
+
+---
+
+## 📁 Step 3: Place Image in the Correct Folder
+
+1. Go to your project’s `img/` folder  
+2. Create a new folder named `maps`  
+3. Move your exported image into this folder  
+4. Rename it if you want (this name will be selected later in the plugin setup)
+
+---
+
+## ⚙️ Step 4: Link Your Map in Plugin Settings
+
+In the **Plugin Manager**:
+
+1. Locate the `InteractiveRpgMap` plugin  
+2. Find the parameter called: **`SETUP YOUR MAPS`**  
+3. Double-click to open the configuration editor
+
+Here you can define **one or more maps** and override global settings per map if needed.
+
+---
+
+## 🧭 Step 5: Define Map Parameters
+
+To make the map show up properly, only the **following fields are required**:
+
+### ✅ `Editor Map Name`
+This must match the **exact name** of your map in the editor (not the ID!).  
+Make sure to include **spaces, special characters**, and **capitalization** exactly as they appear.
+
+> 🔒 Example: `"Underground - Lab Level B2"`
+
+### 📝 `Custom Map Name` *(optional)*
+This is a **display name** shown on top of the map. You can leave it empty.
+
+### 🎯 `Enable Player Tracking`
+Turn this on or off depending on whether you want the player to appear on the map.
+
+---
+
+## 📌 Notes for Quick Testing
+
+- Any value set to `0` usually means “use global/default” — leave them as-is for now.
+- You can always come back later to add map switching, POIs, or NPC overlays.
+
+---
+
+✅ That’s it! You now have a working map overlay for your selected map.
+
+
+
+
 ## How to Create a Map?
 
 If you want to track the player's position as accurately as possible, you should export your finished map directly from RPG Maker MV.
