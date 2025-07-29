@@ -10,7 +10,7 @@ If you want to track the player's position as accurately as possible, you should
 This way, you'll know the exact resolution of the image you need to work with. The best approach is to redesign your map based on this exported image.
 
 > [!NOTE]
-> Create a maps folder inside the img folder, because this is where you will be able to load the map images for the track.
+> Create a **maps folder** inside the **img folder**, because this is where you will be able to load the map images for tracks.
 
 ---
 
