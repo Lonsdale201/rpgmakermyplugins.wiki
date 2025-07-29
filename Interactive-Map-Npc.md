@@ -1,0 +1,1 @@
+Here you will find descriptions and help related to the Interactive Map NPC add-on.
