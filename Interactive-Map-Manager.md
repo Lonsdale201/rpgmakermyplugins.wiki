@@ -1,0 +1,1 @@
+This Manager is just a utility file with no settings, but it is necessary if you want to use interactions.
