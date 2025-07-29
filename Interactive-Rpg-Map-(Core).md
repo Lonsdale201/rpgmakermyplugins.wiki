@@ -245,9 +245,9 @@ Each condition has an optional fallback message:
 
 Use **RPG Maker MV control characters** in the text:
 
-```rpgm
-\C[10]You need the special item to read this map\C[0]
-\I[64] \C[2]Only available after unlocking the shrine\C[0]
+
+`\C[10]You need the special item to read this map\C[0]`
+`\I[64] \C[2]Only available after unlocking the shrine\C[0]`
 
 ### Optional Addons
 
