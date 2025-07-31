@@ -16,6 +16,9 @@ These POIs enhance your world by allowing players to:
 - **Load other map-based areas** dynamically  
 - **Display a portrait window** showing the element’s name, description, and image
 
+<img width="1451" height="1444" alt="image" src="https://github.com/user-attachments/assets/83dfc667-925f-43ca-9634-baa902ec958f" />
+
+
 ---
 
 ## Image Folder Setup
