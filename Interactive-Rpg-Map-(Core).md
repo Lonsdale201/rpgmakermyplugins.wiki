@@ -46,14 +46,13 @@ Here you can define **one or more maps** and override global settings per map if
 
 To make the map show up properly, only the **following fields are required**:
 
-### ✅ `Editor Map Name`
-This must match the **exact name** of your map in the editor (not the ID!).  
-Make sure to include **spaces, special characters**, and **capitalization** exactly as they appear.
+### ✅ `Target Map ID`
+It is important to specify the ID of the editor map for which you want to set the map. When you open a map in the editor, you will find the id, e.g. 004. You only need to enter the 4; the 00 is never needed.
 
-> Example: `"Underground - Lab Level B2"`
+> Example: `"4"`
 
 ###  `Custom Map Name` *(optional)*
-This is a **display name** shown on top of the map. You can leave it empty.
+This is a **display name** shown on top of the map. You can leave it empty. This name appears in the top level window system. If you use it. Or, on the map itself.
 
 ### `Enable Player Tracking`
 Turn this on or off depending on whether you want the player to appear on the map.
