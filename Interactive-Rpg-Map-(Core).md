@@ -281,9 +281,10 @@ The final plugin setting group — **`MAPS`** — allows you to define **per-map
 
 ### Structured Parameters
 
-#### `Editor Map Name`  
-This must **exactly match** the name of the map in the RPG Maker MV editor.  
-> ⚠️ This is **not** the map ID – use the **exact name**.
+#### `Target Map ID`  
+It is important to specify the ID of the editor map for which you want to set the map. When you open a map in the editor, you will find the id, e.g. 004. You only need to enter the 4; the 00 is never needed.
+
+> Example: `"4"`
 
 #### `Custom Map Name`  
 Optional name that appears at the **top-center of the map screen**. This is shown as plain text unless the image version is used.
@@ -292,6 +293,17 @@ Optional name that appears at the **top-center of the map screen**. This is show
 Display the map name as a **custom image** instead of text.  
 - Place your label image inside the folder: `img/maplabels/`
 - Leave this blank to skip map name display entirely.
+
+#### `Choose the position`
+Where to draw the map name (Custom map name or Custom map name as img) inside the map window. (not affect the **Top level window**)  
+
+- Top left
+- Top center
+- Top right
+- Bottom left
+- Bottom center
+- Bottom right
+
 
 #### `Map Name Auto Scale`  
 If the image is too large, this setting can **auto-scale** it down.  
