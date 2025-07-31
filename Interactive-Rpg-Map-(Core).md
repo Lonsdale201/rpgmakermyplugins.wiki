@@ -209,6 +209,7 @@ This is a **text array**, where each entry defines one dynamic element per line.
 | `showmap`       | Displays the name of the current map. Must be defined in the map's plugin config (`Custom map name`). |
 | `showselected`  | Shows the name of the **currently selected** POI or NPC (works if using InteractiveMapElements or InteractiveMapNpc). |
 | `showbreadcumb` | Shows a breadcrumb-style path of map hierarchy (e.g., `World / Caveroom`) if parent-child maps are linked. |
+| `showbreadcumb topleveloff` | Shows a breadcrumb-style path of map hierarchy (e.g., `World / Caveroom`) if parent-child maps are linked but remove the first top parent  |
 
 You can include **multiple elements at once** to display them side-by-side in the top window.
 
