@@ -1,25 +1,75 @@
-Here you will find all available plugin commands, separately for each related plugin.
+#  InteractiveMapElements – Plugin Commands
 
-## InteractiveMapElements
+This document lists all available plugin commands for the **InteractiveMapElements** plugin.
 
-**Supported Commands**
-Please do not enter <>.
-You must always enter the name of the element in the plugin commands. This is the name of the element that you specified in the **parameters when you created it in the Config menu.**
+>  **Important:** `<Elements name>` must match the name you defined in the configuration menu.  
+> **Do not** include the `< >` symbols in the actual commands.
 
-ShowElements <Elements name>
-DisableElements <Elements name>
+---
 
-Example: 
-`ShowElements ForestHouse `, 
-`DisableElements ForestHouse`
+## Visibility Control
 
-ChangeElementsPosition <Elements name> <X> <y>
-After entering the name of the element, specify its new position (X = X coordinate) Y = y coordinate
+### `ShowElements <Elements name>`
+Displays the specified element on the map.
 
-Example: `ChangeElementsPosition ForestHouse 10 6`
+**Example:**
+```
+ShowElements ForestHouse
+```
 
-ChangeElementsImg <Elements name> <new sprite img file name>
-It is acceptable to specify the file extension (e.g., .png), but it is not mandatory.
-Example: `ChangeElementsImg ForestHouse destroyedhouse` 
+---
 
+### `DisableElements <Elements name>`
+Hides the specified element from the map.
 
+**Example:**
+```
+DisableElements ForestHouse
+```
+
+---
+
+## Change Position
+
+### `ChangeElementsPosition <Elements name> <X> <Y>`
+Changes the position of the given element on the map. Coordinates are tile-based.
+
+**Example:**
+```
+ChangeElementsPosition ForestHouse 10 6
+```
+
+---
+
+## Change Image
+
+### `ChangeElementsImg <Elements name> <New Image File>`
+Changes the image of the specified element.  
+You may include the file extension (e.g. `.png`), but it's optional.
+
+**Example:**
+```
+ChangeElementsImg ForestHouse destroyedhouse
+```
+
+---
+
+## Interactivity Toggle
+
+### `ElementsEnableInteract <Elements name>`
+Enables interactivity for the given element (e.g. makes it clickable).
+
+**Example:**
+```
+ElementsEnableInteract ForestHouse
+```
+
+---
+
+### `ElementsDisableInteract <Elements name>`
+Disables interactivity for the specified element.
+
+**Example:**
+```
+ElementsDisableInteract ForestHouse
+```
