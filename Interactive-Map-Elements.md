@@ -206,3 +206,6 @@ Each option consists of: command:Label
 
 <img width="650" height="450" alt="image" src="https://github.com/user-attachments/assets/eb87a414-c5d7-439f-939f-8bfc26838808" />
 
+> [!TIP]
+> These menu options require the relevant parameters (like `Related Map ID`, `Teleport Location`, etc.) to be defined above.  
+> This makes the interaction menu **partially hybrid**, as menu entries still rely on base-level parameters.
