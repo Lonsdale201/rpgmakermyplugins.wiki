@@ -24,7 +24,7 @@ These POIs enhance your world by allowing players to:
 ## Image Folder Setup
 
 > [!IMPORTANT]
-> Before you begin using this plugin, **create the following folder** inside your project's `img` directory:
+> Before you begin using this plugin, **create the following folder** inside your project's `img` directory: **interactivelements**
 
 **All element images must be placed in this folder.**
 
