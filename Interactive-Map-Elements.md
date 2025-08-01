@@ -1,10 +1,11 @@
 # Interactive Map Elements Addon
 
 **InteractiveMapElements** is an addon plugin for the main **Interactive Rpg Map** system used in **RPG Maker MV**.  
+> [!IMPORTANT]
 > **Load Order Warning:** Make sure this addon is loaded *after* the main plugin to ensure proper functionality.
 
 > [!WARNING]
-> For the interactions to work, please load the InteractiveMapManager plugin in the correct order!
+> **For the interactions to work, please load the InteractiveMapManager plugin in the correct order! (Under the Map Elements plugin)**
 
 ---
 
