@@ -184,7 +184,9 @@ You can enable a **player marker** that shows the player’s current position on
 
 You can also **override the tracking behavior per map**, in case you don’t want the marker on certain maps.
 
----
+####  Player Tag Label
+
+If you want, you can also display text next to the player's name. For example, you can write "You" to indicate that this is the player.
 
 ---
 
