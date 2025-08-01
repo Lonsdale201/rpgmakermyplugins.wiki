@@ -19,6 +19,9 @@ Inside RPG Maker MV:
 2. Choose **"Save as Image"**  
    This will export a `.png` image of your current map.
 
+<img width="413" height="469" alt="image" src="https://github.com/user-attachments/assets/e9ef18dd-b1ab-4620-b86f-bce9a0922f1c" />
+
+
 ---
 
 ## Step 3: Place Image in the Correct Folder
@@ -39,6 +42,9 @@ In the **Plugin Manager**:
 3. Double-click to open the configuration editor
 
 Here you can define **one or more maps** and override global settings per map if needed.
+<img width="486" height="537" alt="image" src="https://github.com/user-attachments/assets/b68c4fd9-8d89-4661-857f-3842b4ec297b" />
+
+<img width="518" height="492" alt="image" src="https://github.com/user-attachments/assets/b7931f5e-017a-401f-b00d-c1e0f11731b0" />
 
 ---
 
