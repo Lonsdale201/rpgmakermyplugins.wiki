@@ -177,6 +177,12 @@ Specify which **Common Event** from your project to run when the POI is triggere
 
 ---
 
+## Battle Processing
+
+You can start the battle immediately. You must enter the exact name of the **Troop,** and you can also enter the following as an additional parameters: **gameover canescape**
+
+---
+
 ## Interaction Options (for Option Menu)
 
 These define the **choices** that appear in the interactive menu when using the `Open option menu` or `Open portrait and option window` types.
@@ -193,7 +199,10 @@ Each option consists of: command:Label
 | `openload` | Loads a related map | `openload:Explore` |
 | `teleport` | Teleports the player | `teleport:Travel` |
 | `runcommonevent` | Runs a common event | `runcommonevent:Activate` |
+| `battle` | Start battle| `battle:Fight!` |
 
 > Note: These menu options require the relevant parameters (like `Related Map ID`, `Teleport Location`, etc.) to be defined above.  
 > This makes the interaction menu **partially hybrid**, as menu entries still rely on base-level parameters.
+
+<img width="650" height="450" alt="image" src="https://github.com/user-attachments/assets/eb87a414-c5d7-439f-939f-8bfc26838808" />
 
