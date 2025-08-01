@@ -73,3 +73,13 @@ Disables interactivity for the specified element.
 ```
 ElementsDisableInteract ForestHouse
 ```
+
+#  InteractiveMapNpc – Plugin Commands
+
+### `removeeventfromthemap <eventID>`
+Removes the event from the map. If you do not specify an event ID, it will attempt to remove the event for which the command was executed. Commands monitor the current event page.
+
+---
+
+### `addeventtothemap <eventID>`
+Adds the event to the map. If you do not specify an event ID, it will attempt to add the event for which the command was executed. Commands monitor the current event page.
