@@ -74,6 +74,18 @@ Disables interactivity for the specified element.
 ElementsDisableInteract ForestHouse
 ```
 
+---
+
+### `ChangeElementsInteract <Elements name> <Interact type>`
+Change the interaction mode of the given element (poi) to another one.
+Parameters it accepts: portrait, options, both, teleport, openload, processbattle, runcommonevent
+
+**Example:**
+```
+ChangeElementsInteract ForestHouse teleport
+```
+---
+
 #  InteractiveMapNpc – Plugin Commands
 
 ### `removeeventfromthemap <eventID>`
