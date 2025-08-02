@@ -8,7 +8,8 @@ It is **critical** to maintain the following load order in your **Plugin Manager
 2. `InteractiveMapElements` *(optional)*  
 3. `InteractiveMapNpc` *(optional)*  
 4. `InteractiveMapManager` *(optional)*  
-5. `InteractiveRpgMapControls`
+5. `InteractiveMapUserMarkers` *(optional)*  
+6. `InteractiveRpgMapControls`
 
 ---
 
