@@ -219,6 +219,7 @@ This is a **text array**, where each entry defines one dynamic element per line.
 | `showselected`  | Shows the name of the **currently selected** POI or NPC (works if using InteractiveMapElements or InteractiveMapNpc). |
 | `showbreadcumb` | Shows a breadcrumb-style path of map hierarchy (e.g., `World / Caveroom`) if parent-child maps are linked. |
 | `showbreadcumb topleveloff` | Shows a breadcrumb-style path of map hierarchy (e.g., `World / Caveroom`) if parent-child maps are linked but remove the first top parent  |
+| `showcoord` | Technically, it is more useful for debugging. It shows the coordinates of the player's current position. No further settings are required. |
 
 You can include **multiple elements at once** to display them side-by-side in the top window.
 
