@@ -47,8 +47,6 @@ OpenMap
 OpenMap 12
 ```
 
----
-
 ## Notes
 - Opening conditions (e.g. required item/skill/switch, minimum level, `requireVisitedOnce`) are defined in the plugin settings and per-map configuration.  
 - If conditions are not met, the configured error message will be displayed.  
