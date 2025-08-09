@@ -1,3 +1,61 @@
+# InteractiveRpgMap – Plugin Commands
+
+This section lists all available plugin commands for the **InteractiveRpgMap** (core) plugin.
+
+---
+
+## Disable / Enable
+
+### `DisableMap [current] [fallback...]`
+Disables opening the interactive map.  
+Options:  
+- `current` → Only affects the **current** map.  
+- `fallback` → *Optional*, can be either **text** or an **image filename** (`.png/.jpg/.jpeg/.bmp`).  
+  - For images: loaded from the `img/maps/` folder (only the filename is needed, without path).  
+  - For text: shown as a message to the player.  
+
+**Examples:**
+```
+DisableMap
+DisableMap current
+DisableMap current No map available here yet!
+DisableMap current worldmap_locked.png
+```
+
+### `EnableMap [current]`
+Re-enables map opening.  
+- `current` → Only re-enables it for the **current** map.  
+- If no argument is given, enables map opening **globally**.  
+
+**Examples:**
+```
+EnableMap
+EnableMap current
+```
+
+---
+
+## Open
+
+### `OpenMap [mapId]`
+Opens the interactive map.  
+If no `mapId` is given, it will open the map configuration associated with the **current** map.  
+
+**Examples:**
+```
+OpenMap
+OpenMap 12
+```
+
+---
+
+## Notes
+- Opening conditions (e.g. required item/skill/switch, minimum level, `requireVisitedOnce`) are defined in the plugin settings and per-map configuration.  
+- If conditions are not met, the configured error message will be displayed.  
+- `DisableMap` with a fallback option **overrides** the currently active fallback (both text and image
+
+---
+
 #  InteractiveMapElements – Plugin Commands
 
 This document lists all available plugin commands for the **InteractiveMapElements** plugin.
