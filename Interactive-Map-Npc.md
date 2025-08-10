@@ -23,6 +23,7 @@ Show any event on the Interactive Map by adding an `IME` NOTE in the Event page:
 ### Options
 - `<IME NONAME>` → hides the label under the icon (the label = the event’s name by default)  
 - `<IME H:96 W:96>` → overrides the icon’s size (in pixels) on the map overlay  
+- `<IME NOINT>` → the event remains visible but is **not** clickable on the map (no portrait window; also no `poi-click` emission). 
 
 ### Notes
 - The event’s current character graphic is used as the icon. It live-syncs while the event moves.  
