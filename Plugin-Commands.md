@@ -7,7 +7,7 @@ This section lists all available plugin commands for the **InteractiveRpgMap** (
 ## Disable / Enable
 
 ### `DisableMap [current] [fallback...]`
-Disables opening the interactive map.  
+Disables opening the interactive map. The OpenMap plugin command can override this command. Use **Force mode** for complete closure.
 Options:  
 - `current` → Only affects the **current** map.  
 - `fallback` → *Optional*, can be either **text** or an **image filename** (`.png/.jpg/.jpeg/.bmp`).  
@@ -21,6 +21,21 @@ DisableMap current
 DisableMap current No map available here yet!
 DisableMap current worldmap_locked.png
 ```
+
+---
+
+### `ForceDisableMap [current] [fallback...]`
+This is a complete lockdown, only the EnableMap command can reactivate it, and until it runs, the map cannot be opened. 8or as you have set it)
+
+**Examples:**
+```
+ForceDisableMap
+ForceDisableMap current
+ForceDisableMap current No map available here yet!
+ForceDisableMap current worldmap_locked.png
+```
+
+---
 
 ### `EnableMap [current]`
 Re-enables map opening.  
@@ -46,6 +61,17 @@ If no `mapId` is given, it will open the map configuration associated with the *
 OpenMap
 OpenMap 12
 ```
+
+## Close
+
+### `CloseMap`
+There are no extra parameters; when executed, it closes the currently open map.
+
+**Example:**
+```
+CloseMap
+```
+---
 
 ## Notes
 - Opening conditions (e.g. required item/skill/switch, minimum level, `requireVisitedOnce`) are defined in the plugin settings and per-map configuration.  
