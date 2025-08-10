@@ -43,3 +43,6 @@ This plugin should always be loaded **after** InteractiveRpgMap and any of its a
 
 Without this control layer, those plugins will not receive the necessary input events.
 
+Other supported bind:
+
+backspace, tab, enter, space, shift, ctrl, alt, del, delete
