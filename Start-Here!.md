@@ -11,7 +11,9 @@ It is **critical** to maintain the following load order in your **Plugin Manager
 4. `InteractiveMapManager` *(optional)*  
 5. `InteractiveMapUserMarkers` *(optional)*  
 6. `InteractiveMapRouter` *(optional)* 
-7. `InteractiveRpgMapControls` *(required)*
+7. `InteractiveMapNotes` *(optional)* 
+8. `InteractiveRpgMapControls` *(required)*
+
 ---
 
 ## ✅ Minimal Setup
