@@ -4,12 +4,14 @@
 
 It is **critical** to maintain the following load order in your **Plugin Manager**, especially if you're using interactive map features:
 
+0. `Gamemory` *(optional)*  
 1. `InteractiveRpgMap`  *(required)*
 2. `InteractiveMapElements` *(optional)*  
 3. `InteractiveMapNpc` *(optional)*  
 4. `InteractiveMapManager` *(optional)*  
 5. `InteractiveMapUserMarkers` *(optional)*  
-6. `InteractiveRpgMapControls` *(required)*
+6. `InteractiveMapRouter` *(optional)* 
+7. `InteractiveRpgMapControls` *(required)*
 
 ---
 
@@ -26,6 +28,8 @@ You **do not need** the other plugins unless you want features like:
 - NPC overlays on the map
 - Advanced navigation and map switching
 - Interactive portrait windows
+- Plactable custom markers
+- Route creator
 
 ---
 
@@ -36,6 +40,9 @@ The `InteractiveRpgMapControls` plugin is **required** because it defines:
 - What key or button opens the map
 - Whether the map is accessible from the menu
 - Zoom and navigation shortcuts
+- Navigate between maps
+- Hide routes 
+- etc
 
 > ⚠️ Without this plugin, the map cannot be opened — unless you call it manually via a **Plugin Command**.
 
@@ -63,6 +70,8 @@ In this guide, you'll learn how to:
 | `InteractiveMapElements` | Add static POIs (e.g. towns, doors) with click interaction |
 | `InteractiveMapNpc`      | Shows live NPCs/events from the current map |
 | `InteractiveMapManager`  | Enables map-to-map navigation, teleport logic, fast-travel buttons |
+| `InteractiveMapUserMarkers`  | Players can place their own pins on the maps. |
+| `InteractiveMapRouter`  | Simple route marker like a basic GPS |
 
 ---
 
