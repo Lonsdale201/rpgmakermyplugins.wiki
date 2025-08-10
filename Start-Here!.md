@@ -4,13 +4,14 @@
 
 It is **critical** to maintain the following load order in your **Plugin Manager**, especially if you're using interactive map features:
 
+0. `Gamemory` *(optional)*  
 1. `InteractiveRpgMap`  *(required)*
 2. `InteractiveMapElements` *(optional)*  
 3. `InteractiveMapNpc` *(optional)*  
 4. `InteractiveMapManager` *(optional)*  
 5. `InteractiveMapUserMarkers` *(optional)*  
-6. `InteractiveRpgMapControls` *(required)*
-
+6. `InteractiveMapRouter` *(optional)* 
+7. `InteractiveRpgMapControls` *(required)*
 ---
 
 ## ✅ Minimal Setup
