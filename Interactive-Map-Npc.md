@@ -11,7 +11,10 @@
 
 ## Usage
 
-Show any event on the Interactive Map by adding an `IME` tag in the Event page:
+Show any event on the Interactive Map by adding an `IME` NOTE in the Event page:
+
+<img width="1031" height="755" alt="image" src="https://github.com/user-attachments/assets/b11088d2-a7f2-4444-b1f3-80ba2e38b0b9" />
+
 
 ```
 <IME>
