@@ -187,3 +187,56 @@ Adds the event to the map. If you do not specify an event ID, it will attempt to
 ```
 AddEventToThemap 3
 ```
+
+# Interactive Map User Markers – Plugin Commands
+
+This section lists all available plugin commands for the **InteractiveMapUserMarkers** plugin.
+
+---
+
+### `EnableMarker`
+Allows the player to place markers.
+
+**Example:**
+```
+EnableMarker 
+```
+
+---
+
+### `DisableMarker`
+Does not allow the player to place markers.
+
+**Example:**
+```
+DisableMarker
+```
+
+---
+
+### `EnableMarkerNote`
+Allows us to add a comment to the marker
+
+**Example:**
+```
+EnableMarkerNote
+```
+
+---
+
+### `DisableMarkerNote`
+Does not allow comments to be added to the marker
+
+**Example:**
+```
+DisableMarkerNote
+```
+---
+
+### `DeleteAllMarker`
+Deletes all markers that have been placed. (all map)
+
+**Example:**
+```
+DeleteAllMarker
+```
