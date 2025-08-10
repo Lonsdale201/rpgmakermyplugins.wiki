@@ -2,9 +2,11 @@
 
 **InteractiveMapNpc** is an addon plugin for the main **Interactive Rpg Map** system used in **RPG Maker MV**.
 
-> [!IMPORTANT] **Load Order Warning:** This is a required control plugin and must be placed **below** the other map-related plugins in the load order.
+> [!IMPORTANT] 
+> **Load Order Warning:** This is a required control plugin and must be placed **below** the other map-related plugins in the load order.
 
-> [!WARNING] **Controls and interactions will only work if the InteractiveMapManager plugin is also loaded in the correct order (under the Map Elements plugin)**
+> [!WARNING] 
+> **Controls and interactions will only work if the InteractiveMapManager plugin is also loaded in the correct order (under the Map Elements plugin)**
 
 ---
 
